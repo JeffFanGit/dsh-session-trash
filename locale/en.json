@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Session trash",
+    "description": "Move an idle Session out of the sidebar into a reversible trash, then restore it or delete it permanently. Use “Move to trash” in a Session row’s “More” menu, and manage entries in Settings → Session trash. Running Sessions are refused; logs move to ~/.dsh/session-trash and stay intact until permanent deletion.",
+    "detail": "docs/DETAIL.md"
+  }
+}
